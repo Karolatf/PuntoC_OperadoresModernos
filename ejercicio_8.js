@@ -6,7 +6,7 @@ function fusionarColecciones(lista1, lista2) {
         }
 
         // fusiono sin mutar
-        const fusion = [...lista1, ...lista2];
+        const fusion = [...lista1, ...lista2]; //spread
 
         return fusion;
 
@@ -14,6 +14,17 @@ function fusionarColecciones(lista1, lista2) {
         console.error(error.message);
     }
 }
+const lista1 = [1, 2, 3];
+const lista2 = [4, 5, 6];
+const lista3 = lista1;
 
 // imprimo
-console.log(fusionarColecciones([1,2], [3,4]));
+console.log(fusionarColecciones(lista1, lista2));
+
+lista3.push(7);
+console.log(lista1);
+console.log(lista2);
+
+
+
+
